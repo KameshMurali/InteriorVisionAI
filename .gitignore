@@ -5,7 +5,9 @@ node_modules/
 
 # Expo
 .expo/
+.expo-start.log
 dist/
+dist-ios/
 web-build/
 expo-env.d.ts
 
@@ -22,6 +24,7 @@ expo-env.d.ts
 .metro-health-check*
 
 # debug
+.tmp-*
 npm-debug.*
 yarn-debug.*
 yarn-error.*
@@ -31,11 +34,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
 *.tsbuildinfo
 
 # generated native folders
-/ios
 /android
